@@ -1,0 +1,3 @@
+UDECdash Frontend es un cliente web creado en Vue JS que consume diferentes endpoints de una api provista por UDECdash Backend para obtener la información necesaria a renderizar, en otras palabras es la parte visible de UDECDash.
+
+La aplicación cliente organiza la información y la presenta de forma clara y amigable para el usuario final. Cada reporte cuenta con diferentes niveles de profundidad que le permitirá al docente ir de un dato general del curso a uno más especifico por estudiante, profundizando siempre contextualmente en la información. A medida que la información va siendo más detallada, por ende más extensa, la aplicación entrega diferentes ayudas como filtros y buscadores para simplificar la búsqueda de datos más específicos. 
