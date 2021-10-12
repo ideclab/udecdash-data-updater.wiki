@@ -1,0 +1,5 @@
+UDECDdash es un software capaz de procesar grandes volúmenes de datos generados en Canvas LMS para servirlos en forma de reporte a un docente mediante una interfaz de usuario (GUI) limpia, amigable e intuitiva. La herramienta estandariza el inicio de sesión con Canvas LMS mediante el protocolo de autenticación / autorización OAuth, evitando tener cuentas independientes para acceder al LMS y al sistema de reportes.
+
+La aplicación cuenta con ocho reportes que le permitirán al docente tomar decisiones sobre su curso en base a la actividad generada por sus estudiantes, los reportes son: Visualización por módulo, Visualización por tipo de recurso, Visualización por tipo de archivo, Interacción por recurso, Visualización de recurso, Comunicación del curso, Pánico de evaluación e Interacciones del curso y puedes conocer más sobre ellos en el apartado de reportes.
+
+El software se compone de tres elementos: UDECdash Data Updater, UDECdash Backend e UDECdash Frontend. Esto permite abarcar todo lo necesario para ir desde la obtención de los datos hasta la visualización de los reportes, todos los elementos son requeridos para el correcto funcionamiento de UDECDash.
