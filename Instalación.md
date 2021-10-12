@@ -6,9 +6,9 @@ El desarrollo de UDECDash se basa en los frameworks [Laravel](https://laravel.co
 Como se menciona en otros apartados UDECDash se compone de tres elementos, cada uno cuenta con su guía de instalación y configuración en el respectivo repositorio. Es requerido que todos los elementos hayan sido instalados para un correcto funcionamiento del software.
 
 **Repositorios:**
-- UDECDash Data Updater
-- UDECDash Backend
-- UDECDash Frontend 
+- [UDECDash Data Updater](https://github.com/ideclab/udecdash-data-updater)
+- [UDECDash Backend](https://github.com/ideclab/udecdash-backend)
+- [UDECDash Frontend](https://github.com/ideclab/udecdash-frontend) 
 
 **¿En que orden debería instalarlos?**
 
